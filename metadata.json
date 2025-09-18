@@ -1,0 +1,5 @@
+{
+  "name": "AI Image Studio",
+  "description": "An advanced AI-powered application to generate and edit high-resolution images. Create up to four unique images at once from a text prompt, or upload your own photo to edit and maintain character consistency with stunning detail.",
+  "requestFramePermissions": []
+}
